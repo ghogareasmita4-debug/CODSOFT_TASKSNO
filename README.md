@@ -1,30 +1,30 @@
 # CodSoft Data Analytics Internship
 
-## Task 2: Exploratory Data Analysis (EDA)
+## Task 3: Data Visualization Dashboard
 
 ### Project Description
-This project performs Exploratory Data Analysis (EDA) on a student dataset using Python. The goal is to understand the data and find useful information through basic statistical analysis and charts.
+This project creates a Student Performance Dashboard using Python. It presents student data through different charts to make the information easier to understand.
 
 ### Work Performed
-- Loaded the dataset using Pandas.
-- Displayed the first five rows.
-- Checked dataset information.
-- Generated a statistical summary.
-- Calculated average, highest, and lowest marks.
-- Calculated the average age of students.
-- Checked the number of students in each age group.
-- Created a bar chart of student marks.
+- Loaded the student dataset using Pandas.
+- Created a bar chart to display student marks.
 - Created a histogram to show the distribution of marks.
+- Created a count plot to show the number of students by age.
+- Created a scatter plot to compare age and marks.
+- Combined all four charts into one dashboard.
+- Displayed a summary of student performance.
 
 ### Tools and Technologies
 - Python
 - Pandas
 - Matplotlib
+- Seaborn
 - Visual Studio Code
 
 ### Files Included
-- `task2.py` – Python code for data analysis and visualization.
-- `cleaned_students.csv` – Dataset used for analysis.
+- `task3.py` – Python code used to create the dashboard.
+- `cleaned_students.csv` – Dataset used for visualization.
+- `student_dashboard.png` – Saved dashboard image.
 
 ### Conclusion
-This project helped me understand how to explore and analyze data using Python. I also learned how to create charts to present data in a simple and clear way.
+This project helped me learn how to create visualizations using Python. I also learned how to combine multiple charts into one dashboard to present data clearly.
