@@ -1,36 +1,32 @@
-# Task 4: Customer Data Analysis
+# Task 5: Web Data Extraction and Analysis
 
 ## Objective
-Analyze customer data to understand customer demographics, income, spending behavior, and purchase patterns.
+Extract book information from a website and analyze book prices.
 
 ## Tools Used
 - Python
+- Requests
+- BeautifulSoup
 - Pandas
 - Matplotlib
-- Seaborn
 
 ## Work Performed
-- Loaded and explored customer data.
-- Calculated average customer age.
-- Calculated average annual income.
-- Calculated average spending score.
-- Found total purchase amount.
-- Analyzed customer gender distribution.
-- Created three visualizations.
+- Connected to Books to Scrape website.
+- Extracted 20 book titles and prices.
+- Stored extracted data in a CSV file.
+- Calculated average, highest, and lowest book prices.
+- Created a bar chart to visualize book prices.
 
 ## Key Results
-- Total customers: 12
-- Average age: 31.17
-- Average annual income: 43,166.67
-- Average spending score: 64.58
-- Total purchase amount: 69,000
-- Female customers: 6
-- Male customers: 6
+- Total books extracted: 20
+- Average book price: £38.05
+- Highest book price: £57.25
+- Lowest book price: £13.99
 
-## Visualizations
-1. Spending Score by Gender
-2. Annual Income vs Purchase Amount
-3. Customer Age Distribution
+## Project Files
+- task5.py
+- books_data.csv
+- book_prices.png
 
 ## Conclusion
-The analysis helped understand customer spending patterns, income levels, and customer demographics using Python data analysis and visualization libraries.
+This project demonstrates how Python can extract website data, analyze information, and create visualizations.
