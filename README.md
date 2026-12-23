@@ -1,29 +1,30 @@
 # CodSoft Data Analytics Internship
 
-## Task 1: Data Cleaning and Preprocessing
+## Task 2: Exploratory Data Analysis (EDA)
 
 ### Project Description
-This project focuses on cleaning and preprocessing a student dataset using Python and Pandas.
+This project performs Exploratory Data Analysis (EDA) on a student dataset using Python. The goal is to understand the data and find useful information through basic statistical analysis and charts.
 
 ### Work Performed
-- Imported the student dataset using Pandas.
-- Checked the dataset structure and information.
-- Identified missing values.
-- Detected and removed duplicate records.
-- Handled missing values.
-- Converted Age and Marks columns into integer data types.
-- Saved the cleaned dataset as a new CSV file.
+- Loaded the dataset using Pandas.
+- Displayed the first five rows.
+- Checked dataset information.
+- Generated a statistical summary.
+- Calculated average, highest, and lowest marks.
+- Calculated the average age of students.
+- Checked the number of students in each age group.
+- Created a bar chart of student marks.
+- Created a histogram to show the distribution of marks.
 
 ### Tools and Technologies
 - Python
 - Pandas
-- VS Code
-- GitHub
+- Matplotlib
+- Visual Studio Code
 
 ### Files Included
-- task1.py – Python code for data cleaning.
-- data.csv/students.csv – Original dataset.
-- cleaned_students.csv – Cleaned dataset.
+- `task2.py` – Python code for data analysis and visualization.
+- `cleaned_students.csv` – Dataset used for analysis.
 
 ### Conclusion
-Successfully completed the data cleaning and preprocessing task using Python and Pandas as part of the CodSoft Data Analytics Internship.
+This project helped me understand how to explore and analyze data using Python. I also learned how to create charts to present data in a simple and clear way.
